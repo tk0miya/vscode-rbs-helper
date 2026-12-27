@@ -13,8 +13,8 @@ updates:
     cooldown:
       default-days: 7
     ignore:
-      # Hold Node.js releases until LTS promotion (October each year).
-      # Remove an entry when it enters LTS; add the next April release as it approaches.
+      # Match the Node.js version bundled with VS Code, not the latest LTS.
+      # Bump it manually when the supported VS Code moves to a newer Node.js.
       - dependency-name: "@types/node"
         versions: ["25.x", "26.x", "27.x", "28.x"]
       # vsce rejects @types/vscode newer than engines.vscode.
